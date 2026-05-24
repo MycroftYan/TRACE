@@ -1,0 +1,14 @@
+/example-code/
+/data/
+__pycache__/
+*.pyc
+*.log
+*.out
+*.stackdump
+.claude/
+.cursor/
+.vscode/
+experiments/
+output/
+CaseStudy/
+pic/

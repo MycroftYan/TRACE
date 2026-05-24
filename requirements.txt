@@ -1,0 +1,39 @@
+# =========================
+# Core runtime (Linux + CUDA server friendly)
+# Recommended Python: 3.11
+# =========================
+
+# LLM API
+openai==1.55.3
+
+# NLP
+spacy==3.7.2
+nltk==3.8.1
+
+# Retrieval
+pyserini==0.22.1
+# Keep CPU FAISS for compatibility/stability. Dense retrieval is optional in this project.
+faiss-cpu==1.8.0.post1
+
+# Data & metrics
+pandas==2.0.3
+numpy>=1.22.4,<2.0.0
+scipy>=1.10.0,<1.12.0
+scikit-learn==1.3.2
+tqdm==4.66.1
+jsonlines==4.0.0
+networkx==3.2.1
+rouge==1.0.1
+
+# Helpful utilities
+requests>=2.31.0
+
+# =========================
+# Optional (only if you explicitly want transformer-based spaCy pipeline)
+# =========================
+# spacy-transformers==1.3.5
+# torch==2.4.1
+# torchvision==0.19.1
+# torchaudio==2.4.1
+# Note: for CUDA wheels, install torch packages from pytorch official index
+# according to your server CUDA version (e.g., cu121/cu124).
